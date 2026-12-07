@@ -6,5 +6,5 @@ Chatbot NLP + clasificador visual + agente reactivo para servicio a cliente de u
 - Dependencias: `requirements.txt` (interfaz) y `requirements-api.txt` (servicio).
 - Instalacion: ver notebook `MBIA2602_Proyecto_Final_Ontiveros.ipynb` (ejecutar en Google Colab, en orden).
 - URL publica de la aplicacion: https://mbia2602finalontiveros-acufqzam2rze9g3n79ymbb.streamlit.app/
-- Video de demostracion: [PEGAR ENLACE]
+- Video de demostracion: https://drive.google.com/file/d/199RKp-mpRkOcR7osKvXszlZjGlLKJfF-/view?usp=drive_link
 - Los secretos (`API_URL`, `API_TOKEN`) se configuran en Streamlit Secrets; no se incluyen en el repositorio.
